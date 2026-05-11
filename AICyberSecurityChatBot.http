@@ -1,0 +1,6 @@
+@AICyberSecurityChatBot_HostAddress = http://localhost:5260
+
+GET {{AICyberSecurityChatBot_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
